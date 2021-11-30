@@ -34,7 +34,19 @@
 | test_2.fastq.gz | normal_1.000+disease_0.000_2.fq.gz | test_2.fastq.gz | Synthetic raw reads file used to generate normal test data for mutect2 | data/genomics/homo_sapiens/illumina/fastq/ | https://github.com/GCJMackenzie/datasets_class/tree/master/somatic_calling/reads |
 | test2_1.fastq.gz | normal_0.700+disease_0.300_1.fq.gz | test2_1.fastq.gz | Synthetic raw reads file used to generate tumor test data for mutect2 | data/genomics/homo_sapiens/illumina/fastq/ | https://github.com/GCJMackenzie/datasets_class/tree/master/somatic_calling/reads |
 | test2_2.fastq.gz | normal_0.700+disease_0.300_2.fq.gz | test2_2.fastq.gz | Synthetic raw reads file used to generate tumor test data for mutect2 | data/genomics/homo_sapiens/illumina/fastq/ | https://github.com/GCJMackenzie/datasets_class/tree/master/somatic_calling/reads |
-  
-  
- 
 | **Reference:** |
+| hg38_chr21.fasta | Homo_sapiens_assembly38_chr21.fasta | New File | fasta file containing sequence data from chr21 of hg assembly 38 | data/genomics/homo_sapiens/genome/chr21/sequence/ | https://github.com/lescai-teaching/datasets_class/tree/master/reference/sequence |
+| hg38_chr21.fasta.fai | Homo_sapiens_assembly38_chr21.fasta.fai | New File | index/dictionary file | data/genomics/homo_sapiens/genome/chr21/sequence/ | https://github.com/lescai-teaching/datasets_class/tree/master/reference/sequence |
+| hg38_chr21.dict | Homo_sapiens_assembly38_chr21.dict | New File | index/dictionary file | data/genomics/homo_sapiens/genome/chr21/sequence/ | https://github.com/lescai-teaching/datasets_class/tree/master/reference/sequence |
+| hg38_chr21.fasta.pac | Homo_sapiens_assembly38_chr21.fasta.pac | New File | index/dictionary file | data/genomics/homo_sapiens/genome/chr21/sequence/ | https://github.com/lescai-teaching/datasets_class/tree/master/reference/sequence |
+| hg38_chr21.fasta.bwt | Homo_sapiens_assembly38_chr21.fasta.bwt | New File | index/dictionary file | data/genomics/homo_sapiens/genome/chr21/sequence/ | https://github.com/lescai-teaching/datasets_class/tree/master/reference/sequence |
+| hg38_chr21.fasta.amb | Homo_sapiens_assembly38_chr21.fasta.amb | New File | index/dictionary file | data/genomics/homo_sapiens/genome/chr21/sequence/ | https://github.com/lescai-teaching/datasets_class/tree/master/reference/sequence |
+| hg38_chr21.fasta.ann | Homo_sapiens_assembly38_chr21.fasta.ann | New File | index/dictionary file | data/genomics/homo_sapiens/genome/chr21/sequence/ | https://github.com/lescai-teaching/datasets_class/tree/master/reference/sequence |
+| hg38_chr21.fasta.sa | Homo_sapiens_assembly38_chr21.fasta.sa | New File | index/dictionary file | data/genomics/homo_sapiens/genome/chr21/sequence/ | https://github.com/lescai-teaching/datasets_class/tree/master/reference/sequence |
+| hg38_chr21.1.bt2 | Homo_sapiens_assembly38_chr21.1.bt2 | New File | index/dictionary file | data/genomics/homo_sapiens/genome/chr21/sequence/ | https://github.com/lescai-teaching/datasets_class/tree/master/reference/sequence |
+| hg38_chr21.2.bt2 | Homo_sapiens_assembly38_chr21.2.bt2 | New File | index/dictionary file | data/genomics/homo_sapiens/genome/chr21/sequence/ | https://github.com/lescai-teaching/datasets_class/tree/master/reference/sequence |
+| hg38_chr21.3.bt2 | Homo_sapiens_assembly38_chr21.3.bt2 | New File | index/dictionary file | data/genomics/homo_sapiens/genome/chr21/sequence/ | https://github.com/lescai-teaching/datasets_class/tree/master/reference/sequence |
+| hg38_chr21.4.bt2 | Homo_sapiens_assembly38_chr21.4.bt2 | New File | index/dictionary file | data/genomics/homo_sapiens/genome/chr21/sequence/ | https://github.com/lescai-teaching/datasets_class/tree/master/reference/sequence |
+| hg38_chr21.rev.1.bt2 | Homo_sapiens_assembly38_chr21.rev.1.bt2 | New File | index/dictionary file | data/genomics/homo_sapiens/genome/chr21/sequence/ | https://github.com/lescai-teaching/datasets_class/tree/master/reference/sequence |
+| hg38_chr21.rev.2.bt2 | Homo_sapiens_assembly38_chr21.rev.2.bt2 | New File | index/dictionary file | data/genomics/homo_sapiens/genome/chr21/sequence/ | https://github.com/lescai-teaching/datasets_class/tree/master/reference/sequence |
+| germlineresources | gatkbundle | New Files | subdirectory of 9 germline resources for use with gatk tools (and anything else that uses germline resources in vcf format) | data/genomics/homo_sapiens/genome/chr21/gatkbundle/ | https://github.com/lescai-teaching/datasets_class/tree/master/reference/gatkbundle |
