@@ -29,5 +29,12 @@
 | test2.paired_end.markduplicates.sorted.bam | tumour.md.bam | test2.paired_end.markduplicates.sorted.bam | bam file of tumor reads with duplicates marked | data/genomics/homo_sapiens/illumina/bam/ | https://github.com/GCJMackenzie/datasets_class/tree/master/somatic_calling/alignments |
 | test.paired_end.markduplicates.sorted.bam | normal.md.bam | test.paired_end.markduplicates.sorted.bam | bam file of normal reads with duplicates marked | data/genomics/homo_sapiens/illumina/bam/ | https://github.com/GCJMackenzie/datasets_class/tree/master/somatic_calling/alignments |
 | test2.paired_end.markduplicates.sorted.bam.bai | tumour.md.bam.bai | test2.paired_end.markduplicates.sorted.bam.bai | bam index of tumor reads with duplicates marked | data/genomics/homo_sapiens/illumina/bam/ | https://github.com/GCJMackenzie/datasets_class/tree/master/somatic_calling/alignments |
-| test.paired_end.markduplicates.sorted.bam.bai | normal.md.bam.bai | test.paired_end.markduplicates.sorted.bam.bai | bam index of tumor reads with duplicates marked | data/genomics/homo_sapiens/illumina/bam/ | https://github.com/GCJMackenzie/datasets_class/tree/master/somatic_calling/alignments | 
+| test.paired_end.markduplicates.sorted.bam.bai | normal.md.bam.bai | test.paired_end.markduplicates.sorted.bam.bai | bam index of tumor reads with duplicates marked | data/genomics/homo_sapiens/illumina/bam/ | https://github.com/GCJMackenzie/datasets_class/tree/master/somatic_calling/alignments |
+| test_1.fastq.gz | normal_1.000+disease_0.000_1.fq.gz | test_1.fastq.gz | Synthetic raw reads file used to generate normal test data for mutect2 | data/genomics/homo_sapiens/illumina/fastq/ | https://github.com/GCJMackenzie/datasets_class/tree/master/somatic_calling/reads |
+| test_2.fastq.gz | normal_1.000+disease_0.000_2.fq.gz | test_2.fastq.gz | Synthetic raw reads file used to generate normal test data for mutect2 | data/genomics/homo_sapiens/illumina/fastq/ | https://github.com/GCJMackenzie/datasets_class/tree/master/somatic_calling/reads |
+| test2_1.fastq.gz | normal_0.700+disease_0.300_1.fq.gz | test2_1.fastq.gz | Synthetic raw reads file used to generate tumor test data for mutect2 | data/genomics/homo_sapiens/illumina/fastq/ | https://github.com/GCJMackenzie/datasets_class/tree/master/somatic_calling/reads |
+| test2_2.fastq.gz | normal_0.700+disease_0.300_2.fq.gz | test2_2.fastq.gz | Synthetic raw reads file used to generate tumor test data for mutect2 | data/genomics/homo_sapiens/illumina/fastq/ | https://github.com/GCJMackenzie/datasets_class/tree/master/somatic_calling/reads |
+  
+  
+ 
 | **Reference:** |
