@@ -26,6 +26,7 @@
 | test2.g.vcf.gz | test2.g.vcf.gz | New File | output from haplotypecaller run in GVCF mode using germline diesease sample | data/genomics/homo_sapiens/illumina/gatk/haplotypecaller_calls/ | Local run of gatk_joint_germline_variant_calling subworkflow |
 | test2.g.vcf.gz.tbi | test2.g.vcf.gz.tbi | New File | output index from haplotypecaller run in GVCF mode using germline disease sample | data/genomics/homo_sapiens/illumina/gatk/haplotypecaller_calls/ | Local run of gatk_joint_germline_variant_calling subworkflow |
 | **Somatic:** |
+| Cram file equivalents also added for each of the following bam files |
 | test2.paired_end.recalibrated.sorted.bam | tumour.recal.bam | test2.paired_end.recalibrated.sorted.bam | recalibrated bam file of tumor reads | data/genomics/homo_sapiens/illumina/bam/ | https://github.com/GCJMackenzie/datasets_class/tree/master/somatic_calling/alignments |
 | test.paired_end.recalibrated.sorted.bam | normal.recal.bam | test.paired_end.recalibrated.sorted.bam | recalibrated bam file of normal reads | data/genomics/homo_sapiens/illumina/bam/ | https://github.com/GCJMackenzie/datasets_class/tree/master/somatic_calling/alignments |
 | test2.paired_end.recalibrated.sorted.bam.bai | tumour.recal.bam.bai | test2.paired_end.recalibrated.sorted.bam.bai | recalibrated bam index of tumor reads | data/genomics/homo_sapiens/illumina/bam/ | https://github.com/GCJMackenzie/datasets_class/tree/master/somatic_calling/alignments |
